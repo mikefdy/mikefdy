@@ -18,10 +18,10 @@ Click an empty square. It opens an issue; just press **Submit** and a bot plays 
 | | | |
 |:-:|:-:|:-:|
 | ❌ | ⭕ | ❌ |
-| [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C3&body=Just+press+Submit+%F0%9F%91%8D) | ⭕ | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C5&body=Just+press+Submit+%F0%9F%91%8D) |
-| ⭕ | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C7&body=Just+press+Submit+%F0%9F%91%8D) | ❌ |
+|   | ⭕ | ❌ |
+| ⭕ |   | ❌ |
 
-Your move. You're ❌. Click an empty square.
+You won. Nice one. [Start a new game](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cnew&body=Just+press+Submit+%F0%9F%91%8D).
 
-<sub>Visitors 0 · Bot 0 · Draws 0</sub>
+<sub>Visitors 1 · Bot 0 · Draws 0</sub>
 <!-- TTT:END -->
