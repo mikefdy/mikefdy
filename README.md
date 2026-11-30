@@ -19,7 +19,7 @@ Click an empty square. It opens an issue; just press **Submit** and a bot plays 
 |:-:|:-:|:-:|
 | ❌ | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C1&body=Just+press+Submit+%F0%9F%91%8D) | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C2&body=Just+press+Submit+%F0%9F%91%8D) |
 | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C3&body=Just+press+Submit+%F0%9F%91%8D) | ⭕ | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C5&body=Just+press+Submit+%F0%9F%91%8D) |
-| [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C6&body=Just+press+Submit+%F0%9F%91%8D) | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C7&body=Just+press+Submit+%F0%9F%91%8D) | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C8&body=Just+press+Submit+%F0%9F%91%8D) |
+| ⭕ | [⬜](https://github.com/mikefdy/mikefdy/issues/new?title=ttt%7Cmove%7C7&body=Just+press+Submit+%F0%9F%91%8D) | ❌ |
 
 Your move. You're ❌. Click an empty square.
 
