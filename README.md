@@ -6,9 +6,7 @@
 
 </div>
 
-Based in Berlin. I work on infrastructure at SoundCloud and build things at Revyu AI, still learning something new most weeks.
-
-**Usually working with:** AWS, Terraform, Kubernetes, Docker, Go, Python, TypeScript, PostgreSQL, Prometheus, Grafana.
+Based in Berlin.
 
 ---
 
